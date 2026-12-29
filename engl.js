@@ -1,0 +1,20 @@
+export default {id:"engl",name:"English Language",icon:"✍️",color:"#3A6FE0",wiki:"English grammar",chapters:[
+{id:"composition",t:"Composition (Essay Writing)",model:"book",wiki:"Essay",sum:"Writing a 300–350 word composition — narrative, descriptive, argumentative, or based on a picture.",
+pts:["Choose the topic you know best; plan before writing.","Narrative: past tense, clear sequence, climax.","Descriptive: appeal to senses, vivid adjectives.","Argumentative: take a clear stand with reasons and examples.","Pictorial: interpret the picture freely but connect clearly."],
+f:[],sub:[["Narrative & descriptive","Narrative","narrative|descriptive|story"],["Argumentative essay","Persuasive writing","argumentative|debate|discursive"],["Picture composition","Picture composition","picture|visual"]]},
+{id:"letter",t:"Letter Writing",model:"envelope",wiki:"Letter (message)",sum:"Formal and informal letters — format, tone, and content.",
+pts:["Informal: sender's address, date, salutation (Dear …), body, closing (Yours lovingly).","Formal: sender's address, date, receiver's address, subject, salutation (Sir/Madam), body, Yours faithfully.","Keep formal letters concise and polite.","Subject line summarises purpose.","Avoid abbreviations in formal letters."],
+f:[],sub:[["Formal letter","Business letter","formal"],["Informal letter","Letter (message)","informal|friendly"],["Format & tone","Letter (message)","format|tone|layout"]]},
+{id:"notice",t:"Notice and E-mail Writing",model:"envelope",wiki:"Email",sum:"Drafting a notice and an e-mail on the same content.",
+pts:["Notice: in a box — organisation name, NOTICE, date, heading, body, name & designation.","Answer What, When, Where, Who, How.","E-mail: To, CC, Subject, salutation, body, closing.","Keep both brief and precise (about 50 words for notice).","Use formal language."],
+f:[],sub:[["Notice writing","Notice","notice"],["E-mail writing","Email","e-?mail"]]},
+{id:"comprehension",t:"Comprehension & Summary",model:"book",wiki:"Reading comprehension",sum:"Answering questions on an unseen 500-word passage, word meanings and summary writing.",
+pts:["Read the passage twice; underline key ideas.","Give meanings that fit the context.","Answer in your own words; avoid lifting.","Summary: identify relevant points, write in one paragraph within word limit.","Keep the tense and person consistent."],
+f:[],sub:[["Reading the passage","Reading comprehension","comprehension|passage|unseen"],["Vocabulary in context","Context (language use)","vocabulary|meaning|word"],["Summary writing","Summary","summary"]]},
+{id:"grammar",t:"Grammar: Transformation & Usage",model:"blocks",wiki:"English grammar",sum:"Prepositions, conjunctions, tenses, active–passive, direct–indirect speech and transformation of sentences.",
+pts:["Choose correct prepositions & phrasal prepositions.","Join sentences using conjunctions/relative pronouns.","Active ↔ passive: object becomes subject; be + past participle.","Direct ↔ indirect speech: change pronouns, tense and time words.","Transformations: 'No sooner…than', 'Hardly…when', 'too…to', 'so…that'."],
+f:[],sub:[["Tenses & verbs","Grammatical tense","tense|verb"],["Prepositions & conjunctions","Preposition and postposition","preposition|conjunction"],["Active & passive voice","Passive voice","voice|passive"],["Direct & indirect speech","Indirect speech","narration|speech|reported"],["Transformation of sentences","Sentence (linguistics)","transformation|synthesis"]]},
+{id:"vocab",t:"Vocabulary & Phrasal Verbs",model:"blocks",wiki:"Phrasal verb",sum:"Phrasal verbs, idioms, synonyms and correct word usage.",
+pts:["Phrasal verb = verb + particle (give up, look after).","Learn in context sentences.","Idioms have figurative meanings.","Avoid commonly confused words (affect/effect).","Read widely to build vocabulary."],
+f:[],sub:[["Phrasal verbs","Phrasal verb","phrasal"],["Idioms","Idiom","idiom"]]}
+]};

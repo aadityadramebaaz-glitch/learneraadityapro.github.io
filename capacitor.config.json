@@ -1,0 +1,1 @@
+{ "appId": "in.learners.studio", "appName": "Learners Studio", "webDir": "app", "server": { "androidScheme": "https" }, "android": { "allowMixedContent": false } }

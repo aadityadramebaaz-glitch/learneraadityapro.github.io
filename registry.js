@@ -1,0 +1,26 @@
+// Subject-specific interactive labs (each one is its own lazily loaded module in js/labs/)
+export const LABS = {
+  optics: { sid: 'phy', t: 'Ray-optics bench', d: 'Drag the object past convex or concave lenses and watch rays, image and magnification update live.', ic: 'eye' },
+  circuit: { sid: 'phy', t: 'Circuit board', d: 'Build series and parallel resistor networks with live ammeter and voltmeter readings.', ic: 'spark' },
+  moments: { sid: 'phy', t: 'Moments balance', d: 'Hang weights on a metre rule and test the principle of moments.', ic: 'layers' },
+  ptable: { sid: 'chem', t: 'Periodic table + trends', d: 'Tap elements and heat-map atomic radius, electronegativity and ionisation energy.', ic: 'layers' },
+  balancer: { sid: 'chem', t: 'Equation balancer + mole calculator', d: 'Balance any chemical equation offline and convert mass, moles and gas volume at STP.', ic: 'flask' },
+  tests: { sid: 'chem', t: 'Gas, flame & ion test lab', d: 'Virtual reagent tests with colours, smells and observations exactly as the board expects them written.', ic: 'flask' },
+  microscope: { sid: 'bio', t: 'Virtual microscope', d: 'Zoom into onion peel, cheek cells, stomata and blood smears drawn live at 10× to 40×.', ic: 'eye' },
+  division: { sid: 'bio', t: 'Mitosis vs meiosis stepper', d: 'Scrub through every stage side by side and see where they differ.', ic: 'refresh' },
+  labels: { sid: 'bio', t: 'Hide & test labels', d: 'Every chapter diagram flips into a label quiz — tap the blank to reveal and score yourself.', ic: 'pen' },
+  graph: { sid: 'math', t: 'Graph plotter + reflections', d: 'Plot lines, quadratics and circles; reflect points in the axes and the origin.', ic: 'target' },
+  solids: { sid: 'math', t: '3D solids & mensuration', d: 'Spin a cylinder, cone, sphere or hemisphere and get surface area and volume with every working step.', ic: 'layers' },
+  money: { sid: 'math', t: 'GST, banking & shares sandbox', d: 'Recurring-deposit interest, GST bills and share dividends worked out step by step.', ic: 'spark' },
+  timeline: { sid: 'hist', t: 'Cause → effect timeline', d: 'Zoomable timeline of the National Movement and world history, with each event linked to its causes.', ic: 'clock' },
+  civics: { sid: 'hist', t: 'Civics comparison matrix', d: 'Lok Sabha vs Rajya Sabha, President vs PM, Supreme Court vs High Court — side by side.', ic: 'layers' },
+  topo: { sid: 'geo', t: 'Topo-map trainer', d: 'Read 4- and 6-figure grid references, contours, scale and bearings on a generated toposheet.', ic: 'target' },
+  climate: { sid: 'geo', t: 'Climate-graph builder', d: 'Enter monthly temperature and rainfall to plot a climograph and read off the annual range.', ic: 'sun' },
+  writing: { sid: 'engl', t: 'Writing templates + word counter', d: 'Formal and informal letters, notices, emails and essays with board marking checklists.', ic: 'pen' },
+  grammar: { sid: 'engl', t: 'Transformation drills', d: 'Active↔passive, direct↔indirect and synthesis, with exactly which words changed highlighted.', ic: 'refresh' },
+  devices: { sid: 'lit', t: 'Literary devices deck', d: 'Simile, metaphor, irony, foreshadowing and more, each with a definition, example and exam use.', ic: 'book' },
+  translit: { sid: 'hindi', t: 'देवनागरी लिप्यंतरण', d: 'Type in Roman letters (“prakaash”) and get clean Devanagari (“प्रकाश”) — works fully offline.', ic: 'pen' },
+  vyakaran: { sid: 'hindi', t: 'व्याकरण अभ्यास', d: 'Sandhi, samas, muhavare, vilom and paryayvachi drill decks with instant checking.', ic: 'layers' },
+  java: { sid: 'comp', t: 'Java dry-run stepper', d: 'Step through loops, arrays and strings line by line with a live variable memory table and output console.', ic: 'play' },
+};
+export const labsFor = sid => Object.entries(LABS).filter(([, l]) => l.sid === sid || (sid === 'lit' && l.sid === 'engl' && sid === 'lit' && false));

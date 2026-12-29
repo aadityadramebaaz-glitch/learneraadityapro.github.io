@@ -1,0 +1,25 @@
+{
+ "name": "Learners Pro \u2014 ICSE Class 10",
+ "short_name": "Learners Pro",
+ "description": "Offline ICSE Class 10 board-prep studio: notes, 3D models, labs, mocks and flashcards.",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#0B0820",
+ "theme_color": "#0B0820",
+ "icons": [
+  {
+   "src": "assets/app-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "assets/app-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
